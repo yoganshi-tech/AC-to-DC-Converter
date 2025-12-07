@@ -1,0 +1,51 @@
+Warning: Width correction constrained.  The width correction value must be in the range of [0.000001 mm; 0.199999 mm] for the current design rules.
+Plotted to 'D:\pcb design project\Project 1pcb design\AC to DC convertor\AC to DC convertor-F_Cu.gbr'.
+Plotted to 'D:\pcb design project\Project 1pcb design\AC to DC convertor\AC to DC convertor-B_Cu.gbr'.
+Plotted to 'D:\pcb design project\Project 1pcb design\AC to DC convertor\AC to DC convertor-F_Silkscreen.gbr'.
+Plotted to 'D:\pcb design project\Project 1pcb design\AC to DC convertor\AC to DC convertor-B_Silkscreen.gbr'.
+Plotted to 'D:\pcb design project\Project 1pcb design\AC to DC convertor\AC to DC convertor-F_Mask.gbr'.
+Plotted to 'D:\pcb design project\Project 1pcb design\AC to DC convertor\AC to DC convertor-B_Mask.gbr'.
+Plotted to 'D:\pcb design project\Project 1pcb design\AC to DC convertor\AC to DC convertor-Edge_Cuts.gbr'.
+Created Gerber job file 'D:\pcb design project\Project 1pcb design\AC to DC convertor\AC to DC convertor-job.gbrjob'.
+Info: Done.
+Plotted to 'D:\pcb design project\Project 1pcb design\AC to DC convertor\AC to DC convertor-F_Cu.gbr'.
+Plotted to 'D:\pcb design project\Project 1pcb design\AC to DC convertor\AC to DC convertor-B_Cu.gbr'.
+Plotted to 'D:\pcb design project\Project 1pcb design\AC to DC convertor\AC to DC convertor-F_Silkscreen.gbr'.
+Plotted to 'D:\pcb design project\Project 1pcb design\AC to DC convertor\AC to DC convertor-B_Silkscreen.gbr'.
+Plotted to 'D:\pcb design project\Project 1pcb design\AC to DC convertor\AC to DC convertor-F_Mask.gbr'.
+Plotted to 'D:\pcb design project\Project 1pcb design\AC to DC convertor\AC to DC convertor-B_Mask.gbr'.
+Plotted to 'D:\pcb design project\Project 1pcb design\AC to DC convertor\AC to DC convertor-Edge_Cuts.gbr'.
+Created Gerber job file 'D:\pcb design project\Project 1pcb design\AC to DC convertor\AC to DC convertor-job.gbrjob'.
+Info: Done.
+Plotted to 'D:\pcb design project\Project 1pcb design\AC to DC convertor\AC to DC convertor-F_Cu.gbr'.
+Plotted to 'D:\pcb design project\Project 1pcb design\AC to DC convertor\AC to DC convertor-B_Cu.gbr'.
+Plotted to 'D:\pcb design project\Project 1pcb design\AC to DC convertor\AC to DC convertor-F_Silkscreen.gbr'.
+Plotted to 'D:\pcb design project\Project 1pcb design\AC to DC convertor\AC to DC convertor-B_Silkscreen.gbr'.
+Plotted to 'D:\pcb design project\Project 1pcb design\AC to DC convertor\AC to DC convertor-F_Mask.gbr'.
+Plotted to 'D:\pcb design project\Project 1pcb design\AC to DC convertor\AC to DC convertor-B_Mask.gbr'.
+Plotted to 'D:\pcb design project\Project 1pcb design\AC to DC convertor\AC to DC convertor-Edge_Cuts.gbr'.
+Created Gerber job file 'D:\pcb design project\Project 1pcb design\AC to DC convertor\AC to DC convertor-job.gbrjob'.
+Info: Done.
+Plotted to 'D:\pcb design project\Project 1pcb design\AC to DC convertor\AC to DC convertor-F_Cu.gbr'.
+Plotted to 'D:\pcb design project\Project 1pcb design\AC to DC convertor\AC to DC convertor-B_Cu.gbr'.
+Plotted to 'D:\pcb design project\Project 1pcb design\AC to DC convertor\AC to DC convertor-F_Silkscreen.gbr'.
+Plotted to 'D:\pcb design project\Project 1pcb design\AC to DC convertor\AC to DC convertor-B_Silkscreen.gbr'.
+Plotted to 'D:\pcb design project\Project 1pcb design\AC to DC convertor\AC to DC convertor-F_Mask.gbr'.
+Plotted to 'D:\pcb design project\Project 1pcb design\AC to DC convertor\AC to DC convertor-B_Mask.gbr'.
+Plotted to 'D:\pcb design project\Project 1pcb design\AC to DC convertor\AC to DC convertor-Edge_Cuts.gbr'.
+Created Gerber job file 'D:\pcb design project\Project 1pcb design\AC to DC convertor\AC to DC convertor-job.gbrjob'.
+Info: Done.
+Plotted to 'D:\pcb design project\Project 1pcb design\AC to DC convertor\AC to DC convertor-F_Cu.gbr'.
+Plotted to 'D:\pcb design project\Project 1pcb design\AC to DC convertor\AC to DC convertor-B_Cu.gbr'.
+Plotted to 'D:\pcb design project\Project 1pcb design\AC to DC convertor\AC to DC convertor-F_Silkscreen.gbr'.
+Plotted to 'D:\pcb design project\Project 1pcb design\AC to DC convertor\AC to DC convertor-B_Silkscreen.gbr'.
+Plotted to 'D:\pcb design project\Project 1pcb design\AC to DC convertor\AC to DC convertor-F_Mask.gbr'.
+Plotted to 'D:\pcb design project\Project 1pcb design\AC to DC convertor\AC to DC convertor-B_Mask.gbr'.
+Plotted to 'D:\pcb design project\Project 1pcb design\AC to DC convertor\AC to DC convertor-Edge_Cuts.gbr'.
+Created Gerber job file 'D:\pcb design project\Project 1pcb design\AC to DC convertor\AC to DC convertor-job.gbrjob'.
+Info: Done.
+Info: Done.
+Info: Done.
+Info: Done.
+Info: Done.
+Info: Done.
